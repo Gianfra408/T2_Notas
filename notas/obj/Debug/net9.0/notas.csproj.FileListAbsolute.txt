@@ -1,0 +1,14 @@
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\bin\Debug\net9.0\notas.exe
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\bin\Debug\net9.0\notas.deps.json
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\bin\Debug\net9.0\notas.runtimeconfig.json
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\bin\Debug\net9.0\notas.dll
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\bin\Debug\net9.0\notas.pdb
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\notas.GeneratedMSBuildEditorConfig.editorconfig
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\notas.AssemblyInfoInputs.cache
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\notas.AssemblyInfo.cs
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\notas.csproj.CoreCompileInputs.cache
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\notas.dll
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\refint\notas.dll
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\notas.pdb
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\notas.genruntimeconfig.cache
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\ref\notas.dll

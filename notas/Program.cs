@@ -63,6 +63,10 @@ namespace notas
             double porcentajeDesaprobados = (desaprobados * 100.0) / cantidad;
             Console.WriteLine($"Aprobados    : {aprobados} ({porcentajeAprobados:F2}%)");
             Console.WriteLine($"Desaprobados : {desaprobados} ({porcentajeDesaprobados:F2}%)");
+            if (porcentajeDesaprobados > 75)
+            {
+                Console.WriteLine("ALERTA: Más del 75% del salón está desaprobado.");
+            }
             
         }
     }

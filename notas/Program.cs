@@ -49,12 +49,12 @@ namespace notas
                 }
             }
             Console.WriteLine("--- Reporte del Salón ---"); 
-            Console.WriteLine($"Notas ingresadas: {cantidad}");
+            Console.WriteLine($"Notas ingresadas: [{listaNotas}]");
             double promedio = suma / cantidad;
             Console.WriteLine($"Promedio: {promedio:F2}");
             Console.WriteLine($"Nota máxima: {notaMaxima}");
             Console.WriteLine($"Nota mínima: {notaMinima}");
-            Console.WriteLine($"Lista de notas: {listaNotas}");
+            
         }
     }
 }

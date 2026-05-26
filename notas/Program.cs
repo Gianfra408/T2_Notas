@@ -12,6 +12,9 @@ namespace notas
             double notaMaxima = double.MinValue;
             double notaMinima = double.MaxValue;
             string listaNotas = "";
+            int aprobados = 0;
+            int desaprobados = 0;
+            
             if (cantidad <= 0)
             {
                 Console.WriteLine("Cantidad inválida. Por favor, ingrese un número mayor a cero.");
@@ -33,6 +36,8 @@ namespace notas
                         suma += nota;
                         if (nota > notaMaxima) notaMaxima = nota;
                         if (nota < notaMinima) notaMinima = nota;
+                        if (nota >= 12) aprobados++;
+                        else desaprobados++;
                         if (listaNotas == "")
                         {
                             listaNotas = nota.ToString();
@@ -54,6 +59,10 @@ namespace notas
             Console.WriteLine($"Promedio: {promedio:F2}");
             Console.WriteLine($"Nota máxima: {notaMaxima}");
             Console.WriteLine($"Nota mínima: {notaMinima}");
+            double porcentajeAprobados = (aprobados * 100.0) / cantidad;
+            double porcentajeDesaprobados = (desaprobados * 100.0) / cantidad;
+            Console.WriteLine($"Aprobados    : {aprobados} ({porcentajeAprobados:F2}%)");
+            Console.WriteLine($"Desaprobados : {desaprobados} ({porcentajeDesaprobados:F2}%)");
             
         }
     }

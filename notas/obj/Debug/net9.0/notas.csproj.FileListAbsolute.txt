@@ -12,3 +12,4 @@ C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\refint\notas.dll
 C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\notas.pdb
 C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\notas.genruntimeconfig.cache
 C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\ref\notas.dll
+C:\FUNDAMENTO DE ALGORITMOS_HOME\T2\notas\obj\Debug\net9.0\notas.sourcelink.json

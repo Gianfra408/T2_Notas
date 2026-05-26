@@ -18,14 +18,23 @@ namespace notas
             
             for (int i = 0; i < cantidad; i++)
             {
-                Console.Write("Ingrese la nota {0}: ", i + 1);
-                nota = double.Parse(Console.ReadLine());
-                suma += nota;
-            }
-            if (nota < 0 || nota > 20)
-            {
-                Console.WriteLine("Nota inválida. Por favor, ingrese una nota entre 0 y 20.");
-                return;
+                bool notaValida = false;
+
+                while (!notaValida)
+                {
+                    Console.Write("Ingrese la nota {0}: ", i + 1);
+                    string entrada = Console.ReadLine();
+
+                    if (double.TryParse(entrada, out nota) && nota >= 0 && nota <= 20)
+                    {
+                        notaValida = true;
+                        suma += nota;
+                    }
+                    else
+                    {
+                        Console.WriteLine("Nota inválida, ingresa entre 0 y 20");
+                    }
+                }
             }
 
             double promedio = suma / cantidad;
